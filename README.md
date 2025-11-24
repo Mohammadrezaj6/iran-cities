@@ -69,7 +69,7 @@ ___
 
 ### 🌍 Iran Provinces & Cities JSON
 
-A complete JSON file containing all provinces and cities of Iran — cleanly structured and ready for use in web apps, mobile applications, APIs, bots, backend systems, and academic projects.
+A complete JSON file containing all provinces and cities of Iran cleanly structured and ready for use in web apps, mobile applications, APIs, bots, backend systems, and academic projects.
 ---
 
 ### 📚 Overview
